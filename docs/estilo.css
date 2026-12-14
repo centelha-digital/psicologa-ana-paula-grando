@@ -52,7 +52,7 @@ p { margin: 0 0 1rem; max-width: 60ch; }
 .menu a { text-decoration: none; padding-block: .4rem; }
 .menu a:hover { text-decoration: underline; text-underline-offset: 6px; }
 .menu-botao { display: none; background: none; border: 1px solid rgba(255, 255, 255, .6); border-radius: 10px; padding: .5rem 1rem; font: inherit; color: inherit; cursor: pointer; }
-.botao-topo { padding: .45rem 1.1rem; }
+.botao-topo { padding: .45rem 1.1rem; box-shadow: 6px 6px 14px rgba(255, 255, 255, .6); }
 
 /* Abertura: a foto se apoia numa forma orgânica */
 .abertura { padding-block: clamp(2rem, 5vw, 4rem) calc(var(--curva) + 1.5rem); overflow: hidden; position: relative; isolation: isolate; }
@@ -121,7 +121,7 @@ address { font-style: normal; margin-bottom: 1rem; }
 .direitos { font-size: .9rem; opacity: .85; }
 .rodape :focus-visible { outline-color: var(--branco); }
 
-.flutuante { position: fixed; right: 1rem; bottom: 1rem; z-index: 25; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--acao); color: var(--branco); border: 2px solid var(--branco); }
+.flutuante { position: fixed; right: 1rem; bottom: 1rem; z-index: 25; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: #25D366; color: var(--branco); border: 2px solid var(--branco); }
 .flutuante svg { width: 30px; height: 30px; }
 
 /* Transições entre seções: duas linhas fluidas, rosa pastel e azul marinho */
